@@ -29,6 +29,15 @@ Legitym est une plateforme juridique française assistée par l'IA. Une personne
 | **Annuaire d'avocats** | Plus de 21 000 avocats référencés en France. |
 | **Pour les avocats** | Analyse de dossiers, simulation contradictoire, recherche jurisprudentielle. |
 
+### Dans votre assistant IA
+
+| Où | Comment |
+|---|---|
+| **Claude, ChatGPT et tout client MCP** | Serveur `https://legitym.com/api/mcp` · [installation](https://legitym.com/fr/mcp) |
+| **Claude Code** | `/plugin marketplace add Legitym/claude-plugins` puis `/legitym:check-citation`, `/legitym:article` |
+
+Code source : [**claude-plugins**](https://github.com/Legitym/claude-plugins)
+
 ### Confiance
 
 - Données hébergées dans l'Union européenne, conformité RGPD.
@@ -39,11 +48,12 @@ Legitym est une plateforme juridique française assistée par l'IA. Une personne
 
 - Support : support@legitym.com
 - Commercial : contact@legitym.com
-- Legitym SAS, 58 rue de Monceau, 75008 Paris
+- 58 rue de Monceau, 75008 Paris
 
 <p align="center">
-  <a href="https://www.linkedin.com/company/legitym-ai/">LinkedIn</a> ·
-  <a href="https://x.com/legitym_ai">X</a> ·
-  <a href="https://www.instagram.com/legitym.ai/">Instagram</a> ·
-  <a href="https://www.tiktok.com/@legitym.ai">TikTok</a>
+  <a href="https://www.linkedin.com/company/legitym/">LinkedIn</a> ·
+  <a href="https://x.com/LEGITYM">X</a> ·
+  <a href="https://www.instagram.com/legi_tym/">Instagram</a> ·
+  <a href="https://www.youtube.com/@legitym">YouTube</a> ·
+  <a href="https://fr.pinterest.com/Legitym/">Pinterest</a>
 </p>
